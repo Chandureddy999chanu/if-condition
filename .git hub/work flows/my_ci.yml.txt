@@ -1,10 +1,12 @@
+name: My CI
+
 on:
-    push:
+  push:
 
 jobs:
-    hello:
-        run-on:ubuntu-latest #runnr/git hub runnr, its a github hosted runner
+  hello:
+    runs-on: ubuntu-latest
 
-        steps: # you can execute your own commands
-            -name:print message
-            run: echo "welcome to Github Actions"
+    steps:
+      - name: Print message
+        run: echo "Welcome to GitHub Actions"
